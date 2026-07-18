@@ -1,0 +1,9 @@
+faiss-cpu==1.14.3
+numpy==2.4.4
+scikit-learn==1.8.0
+
+# Optional, only needed if you wire up REAL long-context mode in
+# long_context_pipeline.py (see the llm mode section):
+# google-generativeai   # for Gemini
+# anthropic             # for Claude
+# openai                # for GPT-4.1
